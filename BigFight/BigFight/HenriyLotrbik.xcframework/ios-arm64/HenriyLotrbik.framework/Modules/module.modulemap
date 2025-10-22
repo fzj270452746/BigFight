@@ -1,0 +1,6 @@
+framework module HenriyLotrbik {
+  umbrella header "HenriyLotrbik.h"
+  export *
+
+  module * { export * }
+}

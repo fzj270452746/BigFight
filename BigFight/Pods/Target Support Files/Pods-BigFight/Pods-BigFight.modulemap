@@ -1,0 +1,6 @@
+framework module Pods_BigFight {
+  umbrella header "Pods-BigFight-umbrella.h"
+
+  export *
+  module * { export * }
+}
